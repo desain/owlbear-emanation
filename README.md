@@ -301,7 +301,6 @@ To make a production build run:
 -   More effects!
     -   Localized weather effects - snow, rain
 -   Split out style picker into a larger modal?
--   Move color input to utils
 -   allow user to override shape to select axono transform
 
 ## License

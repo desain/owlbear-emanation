@@ -2,6 +2,7 @@ import OpacityIcon from "@mui/icons-material/Opacity";
 import StormIcon from "@mui/icons-material/Storm";
 import { Stack } from "@mui/material";
 import { produce } from "immer";
+import { ColorInput } from "owlbear-utils";
 import type { AuraConfig } from "../types/AuraConfig";
 import { getLayer } from "../types/AuraConfig";
 import {
@@ -22,7 +23,6 @@ import {
     supportsOverrideShape,
 } from "../types/AuraStyle";
 import { BlendModeSelector } from "./BlendModeSelector";
-import { ColorInput } from "./ColorInput";
 import { CustomShaderInput } from "./CustomShaderInput";
 import { ImageSelector } from "./ImageSelector";
 import { LayerSelector } from "./LayerSelector";
